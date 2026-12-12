@@ -1,0 +1,203 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: dark;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #141d26;
+    color: #f4f6f8;
+  }
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  user-select: none;
+}
+
+/* Subtle custom scrollbars for horizontal pill lists */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Apple VisionOS / macOS top specular rim + GPU pointer spotlight */
+.glass-surface {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.04),
+    0 24px 48px -16px rgba(4, 7, 12, 0.7);
+}
+
+.glass-spotlight {
+  position: relative;
+}
+
+.glass-spotlight::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    320px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(186, 198, 236, 0.1),
+    transparent 65%
+  );
+  transition: opacity 220ms var(--ease-out);
+  z-index: 1;
+}
+
+.glass-spotlight:hover::after {
+  opacity: 1;
+}
+
+/* Tactile button press curve (Emil Kowalski design engineering) */
+.tactile-press {
+  transition:
+    transform 150ms var(--ease-out),
+    background-color 150ms var(--ease-out),
+    border-color 150ms var(--ease-out),
+    color 150ms var(--ease-out);
+}
+
+.tactile-press:active {
+  transform: scale(0.97);
+}
+
+/* Equalizer bar animation for Now Playing widget */
+@keyframes eq-bounce {
+  0%,
+  100% {
+    transform: scaleY(0.4);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-eq-1 {
+  transform-origin: bottom;
+  animation: eq-bounce 1.1s ease-in-out infinite;
+}
+.animate-eq-2 {
+  transform-origin: bottom;
+  animation: eq-bounce 0.85s ease-in-out 0.15s infinite;
+}
+.animate-eq-3 {
+  transform-origin: bottom;
+  animation: eq-bounce 1.25s ease-in-out 0.3s infinite;
+}
+.animate-eq-4 {
+  transform-origin: bottom;
+  animation: eq-bounce 0.95s ease-in-out 0.45s infinite;
+}
+
+/* Pulsing signal dash for Back-end System Architecture Diagram */
+@keyframes flow-pulse {
+  from {
+    stroke-dashoffset: 36;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-flow-pulse {
+  stroke-dasharray: 6 12;
+  animation: flow-pulse 2.6s linear infinite;
+}
+
+.animate-flow-pulse-slow {
+  stroke-dasharray: 5 13;
+  animation: flow-pulse 3.4s linear infinite;
+}
+
+/* Subtle blueprint grid overlay toggled from the Editor Dock */
+.glassos-grid-overlay {
+  background-image:
+    linear-gradient(to right, rgba(186, 198, 236, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(186, 198, 236, 0.14) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Wireframe / X-Ray Layer Inspector Mode toggled from Editor Dock */
+.glassos-wireframe article,
+.glassos-wireframe section,
+.glassos-wireframe aside {
+  outline: 1px dashed rgba(91, 164, 255, 0.45);
+  outline-offset: -1px;
+}
+
+/* Aurora ambient orb drift when Flow Mode is active */
+@keyframes aurora-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(28px, -18px, 0) scale(1.12);
+  }
+}
+
+.animate-aurora {
+  animation: aurora-drift 5.5s ease-in-out infinite;
+}
+
+/* Camera shutter flash */
+@keyframes shutter-flash {
+  0% {
+    opacity: 0.72;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+.animate-shutter-flash {
+  animation: shutter-flash 260ms var(--ease-out) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-eq-1,
+  .animate-eq-2,
+  .animate-eq-3,
+  .animate-eq-4,
+  .animate-flow-pulse,
+  .animate-flow-pulse-slow,
+  .animate-aurora,
+  .animate-shutter-flash {
+    animation: none;
+  }
+
+  .glass-spotlight::after {
+    display: none;
+  }
+}

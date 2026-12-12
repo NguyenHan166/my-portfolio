@@ -1,0 +1,502 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kai Vanderbilt — GlassOS Bento Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian': '#0D0E12',
+        'slate-backdrop': '#141D26',
+        'slate-glow': '#2A3E52',
+        'ios-blue': '#0A66D6',
+        'ios-green': '#34C759',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0E1A38',
+        'light-on-primary-container': '#7783A7',
+        'light-secondary': '#4C6079',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCE1FF',
+        'light-on-secondary-container': '#50647D',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#311303',
+        'light-on-tertiary-container': '#AA785F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F2FBFD',
+        'light-on-background': '#151D1F',
+        'light-surface': '#F2FBFD',
+        'light-surface-dim': '#D3DCDE',
+        'light-surface-bright': '#F2FBFD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#ECF5F7',
+        'light-surface-container': '#E7EFF1',
+        'light-surface-container-high': '#E1EAEC',
+        'light-surface-container-highest': '#DBE4E6',
+        'light-on-surface': '#151D1F',
+        'light-surface-variant': '#E2E2EB',
+        'light-on-surface-variant': '#45464E',
+        'light-outline': '#76777E',
+        'light-outline-variant': '#C6C6CE',
+        'dark-primary': '#BAC6EC',
+        'dark-on-primary': '#242F4E',
+        'dark-primary-container': '#051230',
+        'dark-on-primary-container': '#727DA1',
+        'dark-secondary': '#B3C8E5',
+        'dark-on-secondary': '#1D3249',
+        'dark-secondary-container': '#364B63',
+        'dark-on-secondary-container': '#A5BAD7',
+        'dark-tertiary': '#F4BA9D',
+        'dark-on-tertiary': '#4B2713',
+        'dark-tertiary-container': '#270B00',
+        'dark-on-tertiary-container': '#A4735A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0C1516',
+        'dark-on-background': '#DBE4E6',
+        'dark-surface': '#0D0E12',
+        'dark-surface-dim': '#071011',
+        'dark-surface-bright': '#323B3C',
+        'dark-surface-container-lowest': '#071011',
+        'dark-surface-container-low': '#151D1F',
+        'dark-surface-container': '#192123',
+        'dark-surface-container-high': '#232B2D',
+        'dark-surface-container-highest': '#2E3638',
+        'dark-on-surface': '#F4F6F8',
+        'dark-surface-variant': '#45464E',
+        'dark-on-surface-variant': '#C6C6CE',
+        'dark-outline': '#8F9098',
+        'dark-outline-variant': '#45464E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        '3xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Bebas Neue"', 'sans-serif'],
+        'headline': ['"Bebas Neue"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '42px', letterSpacing: '1.2px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '2.5px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '2.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '500' }],
+        'mono-xs': ['9px', { lineHeight: '12px', letterSpacing: '1.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Outfit:wght@400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-slate-backdrop text-dark-on-surface font-body antialiased selection:bg-ios-blue selection:text-light-on-primary">
+
+  <!-- Atmospheric Blurred Slate-Blue & Charcoal Backdrop -->
+  <div class="relative min-h-[1024px] w-full overflow-x-hidden bg-gradient-to-br from-slate-backdrop via-dark-surface-container-low to-obsidian flex flex-col items-center justify-center p-gutter-lg lg:p-page-margin" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Subtle Ambient Glass Reflections -->
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden">
+      <div class="absolute -top-32 -left-24 w-96 h-96 rounded-full bg-slate-glow/50 blur-3xl"></div>
+      <div class="absolute top-1/3 right-0 w-96 h-96 rounded-full bg-dark-secondary-container/40 blur-3xl"></div>
+      <div class="absolute -bottom-24 left-1/3 w-96 h-96 rounded-full bg-dark-primary-container/60 blur-3xl"></div>
+    </div>
+
+    <!-- Main 1440px Desktop Artboard Container -->
+    <div class="relative z-10 w-full max-w-7xl mx-auto flex flex-col gap-gutter-md">
+
+      <!-- 1. TOP FLOATING NAVIGATION BAR -->
+      <header class="w-full rounded-full bg-obsidian/90 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md">
+        <!-- Left Hamburger Menu -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-on-primary/5 hover:bg-light-on-primary/10 text-dark-on-surface transition-transform duration-state-change ease-state-change active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <span class="material-symbols-outlined text-title-md">menu</span>
+        </button>
+
+        <!-- Center Spaced Uppercase Links -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#home" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface uppercase hover:text-dark-primary transition-colors duration-state-change">HOME</a>
+          <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant uppercase hover:text-dark-on-surface transition-colors duration-state-change">ABOUT</a>
+          <a href="#projects" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant uppercase hover:text-dark-on-surface transition-colors duration-state-change">PROJECTS</a>
+          <a href="#design" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant uppercase hover:text-dark-on-surface transition-colors duration-state-change">DESIGN</a>
+          <a href="#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant uppercase hover:text-dark-on-surface transition-colors duration-state-change">CONTACT</a>
+        </nav>
+
+        <!-- Right Portfolio Badge + 3 macOS Dots -->
+        <div class="flex items-center gap-gutter-md">
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-on-primary/10 border border-light-on-primary/15 text-dark-on-surface">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">PORTFOLIO</span>
+          </span>
+          <div class="hidden sm:flex items-center gap-gutter-xs" aria-hidden="true">
+            <span class="w-3 h-3 rounded-full bg-light-on-primary/25 border border-light-on-primary/20"></span>
+            <span class="w-3 h-3 rounded-full bg-light-on-primary/25 border border-light-on-primary/20"></span>
+            <span class="w-3 h-3 rounded-full bg-light-on-primary/40 border border-light-on-primary/30"></span>
+          </div>
+        </div>
+      </header>
+
+      <!-- 3-COLUMN BENTO DASHBOARD -->
+      <main id="home" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-stretch">
+
+        <!-- 2. LEFT FLOATING VERTICAL DOCK (Photo-Editor Toolbar) -->
+        <aside aria-label="Photo Editor Dock" class="lg:col-span-1 flex lg:flex-col items-center justify-between gap-gutter-sm">
+          <div class="w-full lg:w-16 rounded-full bg-obsidian/75 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl py-gutter-md px-gutter-sm flex lg:flex-col items-center justify-between gap-gutter-md flex-1">
+            <!-- Typography Aa Tool -->
+            <button type="button" aria-label="Typography tool" data-dock-btn class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span data-design-text-token="title-md" class="font-title text-title-md">Aa</span>
+            </button>
+
+            <!-- Infinity -->
+            <button type="button" aria-label="Loop mode" data-dock-btn class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">all_inclusive</span>
+            </button>
+
+            <!-- Grid -->
+            <button type="button" aria-label="Toggle layout grid" data-dock-btn class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">grid_view</span>
+            </button>
+
+            <!-- Brightness -->
+            <button type="button" aria-label="Adjust brightness" data-dock-btn class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">brightness_6</span>
+            </button>
+
+            <!-- Contrast -->
+            <button type="button" aria-label="Adjust contrast" data-dock-btn class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">contrast</span>
+            </button>
+
+            <!-- Layers -->
+            <button type="button" aria-label="Inspect layers" data-dock-btn class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">layers</span>
+            </button>
+
+            <!-- Camera Shutter -->
+            <button type="button" aria-label="Camera shutter" data-dock-btn class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">camera</span>
+            </button>
+          </div>
+
+          <!-- Fingerprint Touch ID Pill -->
+          <button type="button" aria-label="Biometric identity unlock" class="w-14 h-14 lg:w-16 lg:h-16 rounded-2xl bg-obsidian/80 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl flex items-center justify-center text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+            <span class="material-symbols-outlined text-headline-sm">fingerprint</span>
+          </button>
+        </aside>
+
+        <!-- 3. CENTER HERO PORTRAIT STAGE (Focal Point) -->
+        <section aria-label="Portrait Showcase" class="lg:col-span-5 flex flex-col">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative flex-1 min-h-96 rounded-3xl bg-obsidian border border-light-on-primary/15 shadow-2xl overflow-hidden flex flex-col justify-between">
+            <!-- Central Portrait Image -->
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2Kltvj1quMFXEjb_c3LRwq01r6sDNUDU_szQFCKD_eBKbOio8XNDKdMYy19iMzwq1UBl13BYAteVPuUS7w8vxw8RPtAL0H5SvCEO94ULAVW6jKhKPcA_RnebwfOpswa45IEYrFYv4EtlTQpkSj5DluFj35yd_6982QUSirymurvdw-1ZmOpMPdLIYluMPSpNTjUUpPQv_Hf56Fi5AxJEMytk1u6WS96RmFm3dB3f3Ap7QK6LhAzM" alt="Studio portrait of Kai Vanderbilt" class="absolute inset-0 w-full h-full object-cover object-top">
+            <!-- Subtle Editorial Scrims for Floating UI Legibility -->
+            <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-b from-obsidian/50 via-transparent to-obsidian/85"></div>
+
+            <!-- Top-Right Status Pill & Weather Widget -->
+            <div class="relative z-10 flex items-start justify-end gap-gutter-sm p-gutter-lg">
+              <!-- Dark Status Pill (Signal, Wi-Fi, Battery) -->
+              <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-obsidian/80 backdrop-blur-xl border border-light-on-primary/15 shadow-lg text-dark-on-surface">
+                <span class="material-symbols-outlined text-body-md" aria-label="Cellular signal">signal_cellular_alt</span>
+                <span class="material-symbols-outlined text-body-md" aria-label="Wi-Fi connected">wifi</span>
+                <span class="material-symbols-outlined text-body-md" aria-label="Battery full">battery_full</span>
+              </div>
+
+              <!-- Minimalist Monochrome Weather Widget -->
+              <div class="inline-flex items-center justify-center w-14 h-12 rounded-xl bg-light-on-primary/10 backdrop-blur-xl border border-light-on-primary/20 shadow-lg text-dark-on-surface" aria-label="Night partly cloudy">
+                <span class="material-symbols-outlined text-headline-sm">partly_cloudy_night</span>
+              </div>
+            </div>
+
+            <!-- Lower Half Floating iOS UI Elements -->
+            <div class="relative z-10 flex flex-col items-center justify-end gap-gutter-md p-gutter-lg pb-gutter-xl mt-auto">
+
+              <!-- iOS Black Tooltip Bar ("Select | Select All | Paste") -->
+              <div class="relative inline-flex items-center rounded-xl bg-obsidian/95 backdrop-blur-xl border border-light-on-primary/20 shadow-2xl divide-x divide-light-on-primary/15">
+                <button type="button" class="px-gutter-md py-gutter-sm text-dark-on-surface hover:bg-light-on-primary/10 rounded-l-xl transition-colors duration-state-change">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Select</span>
+                </button>
+                <button type="button" class="px-gutter-md py-gutter-sm text-dark-on-surface hover:bg-light-on-primary/10 transition-colors duration-state-change">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Select All</span>
+                </button>
+                <button type="button" class="px-gutter-md py-gutter-sm text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 rounded-r-xl transition-colors duration-state-change">
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">Paste</span>
+                </button>
+                <!-- Caret pointer -->
+                <span aria-hidden="true" class="absolute -bottom-1.5 left-1/2 -translate-x-1/2 w-3 h-3 rotate-45 bg-obsidian border-r border-b border-light-on-primary/20"></span>
+              </div>
+
+              <!-- Glowing Blue iOS Text-Selection Highlight Box with Two Drag Handles -->
+              <div class="relative inline-flex items-center justify-center px-gutter-lg py-gutter-xs bg-ios-blue/90 border border-dark-primary shadow-2xl rounded-sm">
+                <!-- Top-left iOS selection handle -->
+                <span aria-hidden="true" class="absolute -top-2.5 -left-1.5 flex flex-col items-center">
+                  <span class="w-3 h-3 rounded-full bg-ios-blue border-2 border-light-on-primary shadow"></span>
+                  <span class="w-0.5 h-6 bg-ios-blue"></span>
+                </span>
+
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary uppercase tracking-widest">KAI</span>
+
+                <!-- Bottom-right iOS selection handle -->
+                <span aria-hidden="true" class="absolute -bottom-2.5 -right-1.5 flex flex-col items-center">
+                  <span class="w-0.5 h-6 bg-ios-blue"></span>
+                  <span class="w-3 h-3 rounded-full bg-ios-blue border-2 border-light-on-primary shadow"></span>
+                </span>
+              </div>
+
+              <!-- Subtle Role Pill Below Portrait Selection -->
+              <div class="inline-flex items-center px-gutter-lg py-gutter-xs rounded-full bg-obsidian/85 backdrop-blur-md border border-light-on-primary/15 shadow-lg">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface uppercase">VISUAL DESIGNER</span>
+              </div>
+
+            </div>
+          </article>
+        </section>
+
+        <!-- 4. RIGHT BENTO WIDGET COLUMN (2 Sub-Columns) -->
+        <section aria-label="Identity and Micro-Widgets" class="lg:col-span-6 grid grid-cols-1 md:grid-cols-12 gap-gutter-md">
+
+          <!-- TOP CARD (Spans all 12 sub-columns) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-12 rounded-3xl bg-obsidian/95 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-lg flex flex-col sm:flex-row items-start sm:items-center gap-gutter-lg">
+            <!-- Left Identity Cluster: Avatar + Socials + New Post Badge -->
+            <div class="flex flex-col items-center gap-gutter-sm shrink-0">
+              <div class="w-20 h-20 rounded-full p-0.5 bg-gradient-to-tr from-dark-primary/60 to-light-on-primary/20 shadow-lg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7nGxF4aAVgRR9zaB9WEUI_dRkTQJOf-ZGD3aftMYoHgB10Ajy2F-9qNYfFohTWgzOqF1yeTkz_qLsGmO0Op1GK2n-ZvIJaSFk0TeMbcy8c2NuwF7BbrUvoPQSwG1qCQJKpuNsSYvQiEz5TdYwAMMF0tW6Atak2EIormUQHNj_mOVXa4rm8wZKHXwYFRDZJuhK7y4PxtwkMBhu7KTT4jA-OlQTlC1JivJOHuD2JC3QG2vgtNB629fU9g" alt="Kai Vanderbilt avatar" class="w-full h-full rounded-full object-cover">
+              </div>
+
+              <!-- Social Icons (Instagram, Facebook, TikTok) -->
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs text-dark-on-surface">
+                <!-- Instagram SVG -->
+                <a href="#instagram" aria-label="Instagram" class="w-7 h-7 rounded-full bg-light-on-primary/10 hover:bg-light-on-primary/20 flex items-center justify-center transition-colors duration-state-change">
+                  <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2Zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7Zm5.25-2.25a1 1 0 1 1 0 2 1 1 0 0 1 0-2Z"></path>
+                  </svg>
+                </a>
+                <!-- Facebook SVG -->
+                <a href="#facebook" aria-label="Facebook" class="w-7 h-7 rounded-full bg-light-on-primary/10 hover:bg-light-on-primary/20 flex items-center justify-center transition-colors duration-state-change">
+                  <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M13.5 22v-8.25h2.75l.4-3.25H13.5V8.42c0-.94.26-1.58 1.61-1.58h1.72V3.93c-.3-.04-1.32-.13-2.51-.13-2.48 0-4.18 1.51-4.18 4.3v2.4H7.35v3.25h2.79V22h3.36Z"></path>
+                  </svg>
+                </a>
+                <!-- TikTok SVG -->
+                <a href="#tiktok" aria-label="TikTok" class="w-7 h-7 rounded-full bg-light-on-primary/10 hover:bg-light-on-primary/20 flex items-center justify-center transition-colors duration-state-change">
+                  <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3.15 15a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.87a8.16 8.16 0 0 0 4.76 1.52v-3.4a4.85 4.85 0 0 1-1-.3Z"></path>
+                  </svg>
+                </a>
+              </div>
+
+              <!-- New Post Notification Badge -->
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/10 border border-light-on-primary/15 text-dark-on-surface">
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">notifications_active</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">New Post</span>
+              </span>
+            </div>
+
+            <!-- Right Name & 3-Line Bio -->
+            <div class="flex flex-col gap-gutter-sm flex-1">
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface uppercase tracking-wider leading-none">
+                KAI VANDERBILT
+              </h1>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-prose">
+                Visual designer &amp; creative technologist based in Tokyo. Crafting tactile dark-mode interfaces, spatial artboards, and editorial photography.
+              </p>
+            </div>
+          </article>
+
+          <!-- MIDDLE ROW (Split: Left 2x2 iOS Control Center, Right Slim Quick-Action Dock) -->
+          <div class="md:col-span-9 rounded-3xl bg-light-on-primary/10 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-lg flex items-center justify-between gap-gutter-lg">
+            <!-- Left: 2x2 iOS Control Center Glass Widget -->
+            <div class="grid grid-cols-2 gap-gutter-md bg-obsidian/70 backdrop-blur-lg border border-light-on-primary/15 rounded-2xl p-gutter-md shadow-xl">
+              <!-- Airplane Mode -->
+              <button type="button" aria-label="Toggle Airplane Mode" data-cc-toggle="neutral" class="w-12 h-12 rounded-full bg-light-on-primary/15 text-dark-on-surface flex items-center justify-center transition-transform duration-state-change active:scale-95 hover:bg-light-on-primary/25">
+                <span class="material-symbols-outlined text-title-md">flight</span>
+              </button>
+
+              <!-- Green Hotspot (Active) -->
+              <button type="button" aria-label="Toggle Personal Hotspot" data-cc-toggle="green" class="w-12 h-12 rounded-full bg-ios-green text-light-on-primary flex items-center justify-center shadow-lg transition-transform duration-state-change active:scale-95 hover:brightness-110">
+                <span class="material-symbols-outlined text-title-md">wifi_tethering</span>
+              </button>
+
+              <!-- Wi-Fi -->
+              <button type="button" aria-label="Toggle Wi-Fi" data-cc-toggle="neutral" class="w-12 h-12 rounded-full bg-light-on-primary/15 text-dark-on-surface flex items-center justify-center transition-transform duration-state-change active:scale-95 hover:bg-light-on-primary/25">
+                <span class="material-symbols-outlined text-title-md">wifi_off</span>
+              </button>
+
+              <!-- Blue Bluetooth (Active) -->
+              <button type="button" aria-label="Toggle Bluetooth" data-cc-toggle="blue" class="w-12 h-12 rounded-full bg-ios-blue text-light-on-primary flex items-center justify-center shadow-lg transition-transform duration-state-change active:scale-95 hover:brightness-110">
+                <span class="material-symbols-outlined text-title-md">bluetooth</span>
+              </button>
+            </div>
+
+            <!-- Subtle Workspace Telemetry Readout -->
+            <div class="hidden sm:flex flex-col gap-gutter-xs flex-1">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase">STUDIO STATUS</span>
+              <p data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Available for Q1 Commissions</p>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Artboard v4.2 • Tokyo, JST</p>
+            </div>
+          </div>
+
+          <!-- Right Side of Middle Row: Slim Vertical Quick-Action Dock -->
+          <div class="md:col-span-3 rounded-3xl bg-obsidian/85 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-sm flex md:flex-col items-center justify-around gap-gutter-sm">
+            <button type="button" aria-label="Home quick action" class="w-10 h-10 rounded-full bg-light-on-primary/10 hover:bg-light-on-primary/20 text-dark-on-surface flex items-center justify-center transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">home</span>
+            </button>
+            <button type="button" aria-label="Audio quick action" class="w-10 h-10 rounded-full bg-light-on-primary/10 hover:bg-light-on-primary/20 text-dark-on-surface flex items-center justify-center transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">volume_up</span>
+            </button>
+            <button type="button" aria-label="Tools quick action" class="w-10 h-10 rounded-full bg-light-on-primary/10 hover:bg-light-on-primary/20 text-dark-on-surface flex items-center justify-center transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">build</span>
+            </button>
+            <button type="button" aria-label="Flash quick action" class="w-10 h-10 rounded-full bg-light-on-primary/90 hover:bg-light-on-primary text-obsidian flex items-center justify-center shadow-lg transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">bolt</span>
+            </button>
+          </div>
+
+          <!-- BOTTOM ROW (Split: Left "INTRODUCE MYSELF" Card, Right Vertical "PHOTO" Gallery Strip) -->
+          <article id="about" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="md:col-span-9 rounded-3xl bg-light-on-primary/10 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col sm:flex-row items-start gap-gutter-md">
+              <!-- Rounded Square Photo Thumbnail -->
+              <div class="w-28 h-28 sm:w-32 sm:h-32 shrink-0 rounded-2xl overflow-hidden border border-light-on-primary/20 shadow-lg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrYg4g6P9m-wGbMYA52pfifrRqlcKNRxk5k7Sgu_eGeIP3hK-1JuB-P7qE0c4ac_RYj36tHVnplsTHvUAQmiUs6QZ-CWOP0TU38BIs4RDJYu1V9VVNKlM-Alym7oIvZSw9BLILRY7yU4WMfri2ynUbQ90qiOIMEShztAz-7lPtkk-gg8_W0ZGiJCdcWAtXfR6FlR1dQ5y2SSam9kRLTs5am2dT81YSyYhWZDbeq5DhfywSE1Ef" alt="Kai Vanderbilt candid studio moment" class="w-full h-full object-cover">
+              </div>
+
+              <!-- Story Copy -->
+              <div class="flex flex-col gap-gutter-sm flex-1">
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-on-surface uppercase">INTRODUCE MYSELF</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+                  I design digital spaces that feel physical—blending OS micro-interactions, moody studio photography, and bold typographic systems into memorable personal stories.
+                </p>
+              </div>
+            </div>
+
+            <!-- Tiny iOS Camera Mode Strip -->
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-on-primary/10 overflow-x-auto">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">SLO-MO</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">VIDEO</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface uppercase font-semibold">PHOTO</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">PORTRAIT</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">SQUARE</span>
+            </div>
+          </article>
+
+          <!-- Right Side of Bottom Row: Vertical "PHOTO" Gallery Strip -->
+          <aside id="projects" aria-label="Photo Gallery Strip" class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <!-- PHOTO Pill Header -->
+            <div class="w-full py-gutter-xs px-gutter-md rounded-full bg-obsidian border border-light-on-primary/15 text-center shadow-lg">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface uppercase">PHOTO</span>
+            </div>
+
+            <!-- 3 Stacked Rounded Preview Thumbnails -->
+            <div class="flex-1 rounded-2xl bg-light-on-primary/10 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-sm flex flex-row md:flex-col items-center justify-between gap-gutter-sm">
+              <a href="#photo-1" class="w-full h-16 rounded-xl overflow-hidden border border-light-on-primary/20 hover:border-light-on-primary/50 transition-transform duration-state-change hover:scale-105">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAS7MoiXRMR5_7csZDh6543l7lLYCIRLWQYoM4Iy60ZBHf9u__T54P8gnyTADzYXZFwBO5dm_8L8v0baOudN0NEsYVbS0KFRaWwVStv0NGX3H3ZquUZcc5rYOfK38A9kOyS7CY_7ISFl0rYtSqywpgwAgeVjkuqoVy5c0tnXCcKAh5t4fJNu6HReYcIhJUzTs2qBEQW6HR8Pk_Q-JR_3Yc4-9dF2Jm2yqr9nulAwI62Cucx" alt="Architectural twilight study" class="w-full h-full object-cover">
+              </a>
+              <a href="#photo-2" class="w-full h-16 rounded-xl overflow-hidden border border-light-on-primary/20 hover:border-light-on-primary/50 transition-transform duration-state-change hover:scale-105">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBU0WrtPl3PUZmUSSrxlUYr_6MZUmCSDNcBrLvP7HpS3Szi3xW2qVAQGyuW1bzgL9FtLQjPc5cQL7PrsKOLiQegwGrPGC1B1-u1_UvE50xwAyouMYfKId5cHZa_DANhRvo2tMnN8R0QGa89v54mUAxCmy_uWlcdx744sp24OpdXqkInh3KexItJJPf6YmMAl9cOVts6v5estp90ORkwQH_pTMErLg7khSMTWduWG3rYXgce_A" alt="Minimalist dark workspace" class="w-full h-full object-cover">
+              </a>
+              <a href="#photo-3" class="w-full h-16 rounded-xl overflow-hidden border border-light-on-primary/20 hover:border-light-on-primary/50 transition-transform duration-state-change hover:scale-105">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBgdfsmbGDumy-d8YDXPpTJYZSIy7_eBJ66xry_AWDY2lyEuJ7IkvtfV9y3z9i5tnDvsL0FkXcSbBFAKgh17FJRuRgICTdiddcrJD004lXJqGMvyOYyGVmX6UpU9cgunBB8UulaKmzRY_3llvk-QSoqdXq43AWaBu_87ZWKng6GDOiAJH3dVNtHulvSd7bacRA1qxlOoei3BU6GrdtHbaKrE_QLN062BOwpC1Wj1fpQ63wCsQ" alt="Abstract frosted glass sculpture" class="w-full h-full object-cover">
+              </a>
+            </div>
+          </aside>
+
+        </section>
+
+      </main>
+
+      <!-- 5. BOTTOM FOOTER PILL -->
+      <footer id="contact" class="w-full rounded-full bg-obsidian/95 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl px-gutter-xl py-gutter-md flex items-center justify-center text-center">
+        <p data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface uppercase tracking-widest">
+          DESIGNING QUIET SYSTEMS IN LOUD SPACES
+        </p>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- Interactive Micro-Widget Script -->
+  <script>
+    (function () {
+      var toggles = document.querySelectorAll('[data-cc-toggle]');
+      toggles.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-cc-toggle');
+          if (mode === 'green') {
+            btn.classList.toggle('bg-ios-green');
+            btn.classList.toggle('text-light-on-primary');
+            btn.classList.toggle('bg-light-on-primary/15');
+            btn.classList.toggle('text-dark-on-surface');
+          } else if (mode === 'blue') {
+            btn.classList.toggle('bg-ios-blue');
+            btn.classList.toggle('text-light-on-primary');
+            btn.classList.toggle('bg-light-on-primary/15');
+            btn.classList.toggle('text-dark-on-surface');
+          } else {
+            btn.classList.toggle('bg-light-on-primary/15');
+            btn.classList.toggle('bg-light-on-primary/35');
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

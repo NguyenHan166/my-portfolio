@@ -1,0 +1,188 @@
+import type { LocalizedText, ProjectCategory, ProjectItem } from './types';
+
+export const PROJECT_CATEGORIES: { id: ProjectCategory; label: LocalizedText }[] = [
+  { id: 'all', label: { vi: 'Tất cả Labs', en: 'All Labs' } },
+  { id: 'product', label: { vi: 'Sản phẩm Web', en: 'Web Products' } },
+  { id: 'ai', label: { vi: 'AI & Công cụ', en: 'AI & Tools' } },
+  { id: 'cloud', label: { vi: 'Chuyển đổi số', en: 'Digital Civic' } },
+];
+
+export const PROJECTS: ProjectItem[] = [
+  {
+    id: 'uy-tin-mang',
+    index: '01',
+    labCode: 'EXP-01',
+    icon: 'verified_user',
+    accent: 'green',
+    title: 'UY TÍN MẠNG',
+    category: ['product'],
+    status: { vi: 'Đang chạy • 10K+ Users', en: 'Live • 10K+ Users' },
+    year: '2025',
+    featured: true,
+    description: {
+      vi: 'Nền tảng tra cứu và cảnh báo thông tin lừa đảo trực tuyến, giúp người dùng kiểm tra nhanh độ uy tín trước khi giao dịch.',
+      en: 'An online scam lookup & trust-checking platform helping users verify safety before transacting.',
+    },
+    highlights: [
+      {
+        vi: 'Phục vụ hơn 10.000 người dùng thực tế trong hệ sinh thái chống lừa đảo.',
+        en: 'Serving 10,000+ real users across the anti-phishing ecosystem.',
+      },
+      {
+        vi: 'Kiến trúc API Node.js + PostgreSQL tối ưu tốc độ tra cứu và bảo mật.',
+        en: 'Node.js + PostgreSQL API architecture optimized for rapid lookup and security.',
+      },
+    ],
+    tags: ['Node.js', 'React', 'PostgreSQL'],
+    image: '/images/labs/uytinmang.png',
+    imagePosition: '50% 0%',
+    demoUrl: 'https://uytinmang.vn',
+    sourceUrl: 'https://github.com/NguyenHan166',
+  },
+  {
+    id: 'letoile-cinema',
+    index: '02',
+    labCode: 'EXP-02',
+    icon: 'movie',
+    accent: 'amber',
+    title: "L'ÉTOILE CINEMA",
+    category: ['product'],
+    status: { vi: 'Live • Streaming', en: 'Live • Streaming' },
+    year: '2026',
+    description: {
+      vi: 'Nền tảng xem phim trực tuyến phong cách Art Deco & Dark Luxury với trải nghiệm điện ảnh tối giản, mượt mà.',
+      en: 'An Art Deco & Dark Luxury movie streaming platform crafted for a refined cinematic viewing experience.',
+    },
+    highlights: [
+      {
+        vi: 'Thiết kế giao diện Dark Luxury cảm hứng Art Deco đậm chất rạp chiếu cổ điển.',
+        en: 'Art Deco-inspired Dark Luxury UI with cinematic typography and dark surfaces.',
+      },
+      {
+        vi: 'Tối ưu tốc độ tải phim, duyệt danh mục và trải nghiệm xem trên mọi màn hình.',
+        en: 'Fast catalog browsing and responsive playback across desktop and mobile.',
+      },
+    ],
+    tags: ['Streaming UI', 'Art Deco', 'Web App'],
+    image: '/images/labs/web-phim.png',
+    imagePosition: '50% 0%',
+    demoUrl: 'https://web-phim.nguyenvanhan.io.vn/',
+    sourceUrl: 'https://github.com/NguyenHan166',
+  },
+  {
+    id: 'hansys-gem-remover',
+    index: '03',
+    labCode: 'EXP-03',
+    icon: 'auto_fix_high',
+    accent: 'cyan',
+    title: 'HANSYS — GEM REMOVER',
+    category: ['ai'],
+    status: { vi: 'Live • AI Tool', en: 'Live • AI Tool' },
+    year: '2026',
+    description: {
+      vi: 'Công cụ xóa watermark Gemini ngay trên trình duyệt — xử lý tức thì, không cần tải ảnh lên server, giữ trọn độ nét gốc.',
+      en: 'Remove Gemini watermarks directly in the browser—instant client-side processing with full original image clarity.',
+    },
+    highlights: [
+      {
+        vi: 'Xử lý trực tiếp trên trình duyệt (client-side), đảm bảo riêng tư và tốc độ tức thì.',
+        en: '100% browser-based processing for instant speed and full user privacy.',
+      },
+      {
+        vi: 'Giao diện kéo–thả gọn nhẹ, tải ảnh kết quả chỉ với 1 cú nhấp.',
+        en: 'Minimal drag-and-drop workflow with one-click clean image export.',
+      },
+    ],
+    tags: ['Canvas / Image', 'Client-side', 'AI Utility'],
+    image: '/images/labs/gem-remover.png',
+    imagePosition: '50% 0%',
+    demoUrl: 'https://gem-remover.nguyenvanhan.io.vn/',
+    sourceUrl: 'https://github.com/NguyenHan166',
+  },
+  {
+    id: 'danh-ba-so-minh-thai',
+    index: '04',
+    labCode: 'EXP-04',
+    icon: 'hub',
+    accent: 'blue',
+    title: 'DANH BẠ SỐ XÃ MINH THÁI',
+    category: ['cloud', 'product'],
+    status: { vi: 'Live • Chuyển đổi số', en: 'Live • Digital Civic' },
+    year: '2026',
+    description: {
+      vi: 'Cổng tra cứu danh bạ số của xã Minh Thái, giúp người dân dễ dàng tìm thông tin liên hệ cán bộ, đơn vị và dịch vụ công tại địa phương.',
+      en: 'Digital directory portal for Minh Thai Commune, helping citizens quickly reach local officials and public services.',
+    },
+    highlights: [
+      {
+        vi: 'Sản phẩm phục vụ trực tiếp công tác Chuyển đổi số & ĐMST tại Phòng VH-XH xã Minh Thái.',
+        en: 'Built directly to support grassroots Digital Transformation at Minh Thai Commune.',
+      },
+      {
+        vi: 'Tra cứu nhanh theo đơn vị, gọi điện trực tiếp chỉ với 1 chạm trên điện thoại.',
+        en: 'Instant search by department with one-tap calling on mobile devices.',
+      },
+    ],
+    tags: ['Chuyển đổi số', 'Minh Thái', 'Web App'],
+    image: '/images/labs/dbsminhthai.png',
+    imagePosition: '50% 0%',
+    demoUrl: 'https://dbsminhthai.nguyenvanhan.id.vn/',
+    sourceUrl: 'https://github.com/NguyenHan166',
+  },
+  {
+    id: 'banh-my-va-xoi-ngoc',
+    index: '05',
+    labCode: 'EXP-05',
+    icon: 'restaurant_menu',
+    accent: 'amber',
+    title: 'BÁNH MÌ & XÔI NGỌC',
+    category: ['product'],
+    status: { vi: 'Live • 146 Phùng Khoang', en: 'Live • F&B Menu' },
+    year: '2025',
+    description: {
+      vi: 'Website thực đơn trực tuyến cho quán Bánh mì và xôi Ngọc (146 Phùng Khoang) — Ngon, Sạch, Rẻ, cập nhật món nhanh gọn.',
+      en: 'Online menu storefront for Banh mi & Xoi Ngoc (146 Phung Khoang)—clean, fast, and effortless to update.',
+    },
+    highlights: [
+      {
+        vi: 'Trình bày thực đơn trực quan, tối ưu đặt món nhanh trên điện thoại.',
+        en: 'Mobile-first visual menu built for quick browsing and ordering.',
+      },
+      {
+        vi: 'Đồng bộ giá và danh sách món linh hoạt, không cần hệ thống quản trị cồng kềnh.',
+        en: 'Lightweight menu & price updates without complex CMS overhead.',
+      },
+    ],
+    tags: ['Next.js', 'Tailwind', 'F&B Web'],
+    image: '/images/labs/banhmyvaxoingoc.png',
+    imagePosition: '50% 0%',
+    demoUrl: 'https://banhmyvaxoingoc.nguyenvanhan.io.vn/',
+    sourceUrl: 'https://github.com/NguyenHan166',
+  },
+  {
+    id: 'nuoi-toi-parody',
+    index: '06',
+    labCode: 'EXP-06',
+    icon: 'sentiment_very_satisfied',
+    accent: 'green',
+    title: 'NUÔI TÔI — PARODY',
+    category: ['product', 'ai'],
+    status: { vi: 'Live • Vui nhộn', en: 'Live • Fun Parody' },
+    year: '2026',
+    description: {
+      vi: 'Website parody hài hước mang phong cách vui nhộn, tương tác thú vị — một góc giải trí đậm chất sáng tạo cá nhân trong Phòng Labs.',
+      en: 'A playful, witty parody website built for laughs and interactive fun inside the personal Lab.',
+    },
+    highlights: [
+      {
+        vi: 'Ý tưởng bắt trend hài hước, giao diện chỉn chu và nhiều tương tác bất ngờ.',
+        en: 'Witty trend-inspired concept with polished UI and playful micro-interactions.',
+      },
+    ],
+    tags: ['Parody', 'Interactive', 'Fun Lab'],
+    image: '/images/labs/nuoitoi.png',
+    imagePosition: '50% 0%',
+    demoUrl: 'https://nuoitoi.nguyenvanhan.io.vn/',
+    sourceUrl: 'https://github.com/NguyenHan166',
+  },
+];

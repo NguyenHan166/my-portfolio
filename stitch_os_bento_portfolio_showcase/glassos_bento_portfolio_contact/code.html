@@ -1,0 +1,439 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Nadia Sherly | GlassOS Bento Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian': '#0D0E12',
+        'slate-backdrop': '#141D26',
+        'slate-glow': '#2A3E52',
+        'ios-blue': '#0A66D6',
+        'ios-green': '#34C759',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0E1A38',
+        'light-on-primary-container': '#7783A7',
+        'light-secondary': '#4C6079',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCE1FF',
+        'light-on-secondary-container': '#50647D',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#311303',
+        'light-on-tertiary-container': '#AA785F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F2FBFD',
+        'light-on-background': '#151D1F',
+        'light-surface': '#F2FBFD',
+        'light-surface-dim': '#D3DCDE',
+        'light-surface-bright': '#F2FBFD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#ECF5F7',
+        'light-surface-container': '#E7EFF1',
+        'light-surface-container-high': '#E1EAEC',
+        'light-surface-container-highest': '#DBE4E6',
+        'light-on-surface': '#151D1F',
+        'light-surface-variant': '#E2E2EB',
+        'light-on-surface-variant': '#45464E',
+        'light-outline': '#76777E',
+        'light-outline-variant': '#C6C6CE',
+        'dark-primary': '#BAC6EC',
+        'dark-on-primary': '#242F4E',
+        'dark-primary-container': '#051230',
+        'dark-on-primary-container': '#727DA1',
+        'dark-secondary': '#B3C8E5',
+        'dark-on-secondary': '#1D3249',
+        'dark-secondary-container': '#364B63',
+        'dark-on-secondary-container': '#A5BAD7',
+        'dark-tertiary': '#F4BA9D',
+        'dark-on-tertiary': '#4B2713',
+        'dark-tertiary-container': '#270B00',
+        'dark-on-tertiary-container': '#A4735A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0C1516',
+        'dark-on-background': '#DBE4E6',
+        'dark-surface': '#0D0E12',
+        'dark-surface-dim': '#071011',
+        'dark-surface-bright': '#323B3C',
+        'dark-surface-container-lowest': '#071011',
+        'dark-surface-container-low': '#151D1F',
+        'dark-surface-container': '#192123',
+        'dark-surface-container-high': '#232B2D',
+        'dark-surface-container-highest': '#2E3638',
+        'dark-on-surface': '#F4F6F8',
+        'dark-surface-variant': '#45464E',
+        'dark-on-surface-variant': '#C6C6CE',
+        'dark-outline': '#8F9098',
+        'dark-outline-variant': '#45464E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        '3xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Bebas Neue"', 'sans-serif'],
+        'headline': ['"Bebas Neue"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '42px', letterSpacing: '1.2px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '2.5px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '2.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '500' }],
+        'mono-xs': ['9px', { lineHeight: '12px', letterSpacing: '1.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Outfit:wght@400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-slate-backdrop text-dark-on-surface font-body antialiased selection:bg-ios-blue selection:text-light-on-primary">
+
+  <!-- Atmospheric Blurred Slate-Blue & Charcoal Backdrop -->
+  <div class="relative min-h-[1024px] w-full overflow-x-hidden bg-gradient-to-br from-slate-backdrop via-dark-surface-container-low to-obsidian flex flex-col items-center justify-center p-gutter-lg lg:p-page-margin" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Subtle Ambient Glass Reflections -->
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden">
+      <div class="absolute -top-32 -left-24 w-96 h-96 rounded-full bg-slate-glow/50 blur-3xl"></div>
+      <div class="absolute top-1/3 right-0 w-96 h-96 rounded-full bg-dark-secondary-container/40 blur-3xl"></div>
+      <div class="absolute -bottom-24 left-1/3 w-96 h-96 rounded-full bg-dark-primary-container/60 blur-3xl"></div>
+    </div>
+
+    <!-- Main 1440px Desktop Artboard Container -->
+    <div class="relative z-10 w-full max-w-7xl mx-auto flex flex-col gap-gutter-md">
+
+      <!-- TOP NAVIGATION BAR (Exact Shell Parity with CONTACT Active) -->
+      <header class="w-full rounded-full bg-obsidian/90 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-on-primary/5 hover:bg-light-on-primary/10 text-dark-on-surface transition-transform duration-state-change ease-state-change active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <span class="material-symbols-outlined text-title-md">menu</span>
+        </button>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../portfolio-bento/GlassOSPortfolio.html" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant uppercase hover:text-dark-on-surface transition-colors duration-state-change py-gutter-xs">HOME</a>
+          <a href="../about-bento/GlassOSAbout.html" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant uppercase hover:text-dark-on-surface transition-colors duration-state-change py-gutter-xs">ABOUT</a>
+          <a href="../projects-bento/GlassOSProjects.html" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant uppercase hover:text-dark-on-surface transition-colors duration-state-change py-gutter-xs">PROJECTS</a>
+          <a href="#design" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant uppercase hover:text-dark-on-surface transition-colors duration-state-change py-gutter-xs">DESIGN</a>
+          <a href="#contact" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface uppercase border-b-2 border-ios-blue shadow-lg py-gutter-xs">CONTACT</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-on-primary/10 border border-light-on-primary/15 text-dark-on-surface">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">PORTFOLIO</span>
+          </span>
+          <div class="hidden sm:flex items-center gap-gutter-xs" aria-hidden="true">
+            <span class="w-3 h-3 rounded-full bg-light-on-primary/25 border border-light-on-primary/20"></span>
+            <span class="w-3 h-3 rounded-full bg-light-on-primary/25 border border-light-on-primary/20"></span>
+            <span class="w-3 h-3 rounded-full bg-light-on-primary/40 border border-light-on-primary/30"></span>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN "CONTACT" BENTO DASHBOARD -->
+      <main id="contact" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-stretch">
+
+        <!-- LEFT SIDEBAR: FLOATING VERTICAL EDITING TOOLBAR DOCK -->
+        <aside aria-label="Photo Editor Dock" class="lg:col-span-1 flex lg:flex-col items-center justify-between gap-gutter-sm">
+          <div class="w-full lg:w-16 rounded-full bg-obsidian/75 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl py-gutter-md px-gutter-sm flex lg:flex-col items-center justify-between gap-gutter-md flex-1">
+            <button type="button" aria-label="Typography tool" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span data-design-text-token="title-md" class="font-title text-title-md">Aa</span>
+            </button>
+            <button type="button" aria-label="Loop mode" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">all_inclusive</span>
+            </button>
+            <button type="button" aria-label="Toggle layout grid" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">grid_view</span>
+            </button>
+            <button type="button" aria-label="Adjust brightness" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">brightness_6</span>
+            </button>
+            <button type="button" aria-label="Adjust contrast" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">contrast</span>
+            </button>
+            <button type="button" aria-label="Inspect layers" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">layers</span>
+            </button>
+            <button type="button" aria-label="Camera shutter" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">camera</span>
+            </button>
+          </div>
+
+          <button type="button" aria-label="Biometric identity unlock" class="w-14 h-14 lg:w-16 lg:h-16 rounded-2xl bg-obsidian/80 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl flex items-center justify-center text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+            <span class="material-symbols-outlined text-headline-sm">fingerprint</span>
+          </button>
+        </aside>
+
+        <!-- 1. LEFT: CONTACT CARD & MESSAGE FORM (iMessage / Mail Compose UI - 5 Columns) -->
+        <section aria-label="Send a Message" class="lg:col-span-5 flex flex-col">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex-1 rounded-3xl bg-obsidian/95 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-on-primary/10">
+              <div class="flex flex-col gap-gutter-xs">
+                <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase leading-none">
+                  SEND A MESSAGE
+                </h1>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">NEW MESSAGE // DIRECT COMPOSE</span>
+              </div>
+              <span class="w-9 h-9 rounded-full bg-light-on-primary/10 border border-light-on-primary/15 flex items-center justify-center text-dark-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble</span>
+              </span>
+            </header>
+
+            <!-- iOS Mail / iMessage Compose Form -->
+            <form id="contactForm" class="flex flex-col gap-gutter-md flex-1">
+              <!-- FROM Input -->
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">FROM:</span>
+                <input type="text" required placeholder="Your Name / Email" class="w-full rounded-2xl bg-light-on-primary/5 border border-light-on-primary/15 px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant/60 focus:border-ios-blue focus:ring-1 focus:ring-ios-blue focus:outline-none">
+              </label>
+
+              <!-- SUBJECT Input -->
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">SUBJECT:</span>
+                <input type="text" required placeholder="Project / Collab / Hello" class="w-full rounded-2xl bg-light-on-primary/5 border border-light-on-primary/15 px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant/60 focus:border-ios-blue focus:ring-1 focus:ring-ios-blue focus:outline-none">
+              </label>
+
+              <!-- MESSAGE Textarea -->
+              <label class="flex flex-col gap-gutter-xs flex-1">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">MESSAGE:</span>
+                <textarea rows="5" required placeholder="Write your thoughts..." class="w-full flex-1 rounded-2xl bg-light-on-primary/5 border border-light-on-primary/15 px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-on-surface-variant/60 focus:border-ios-blue focus:ring-1 focus:ring-ios-blue focus:outline-none resize-none"></textarea>
+              </label>
+
+              <!-- Footer Row: Encrypted Status + Prominent iOS Blue SEND Button Pill -->
+              <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+                <span id="formStatus" data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-sm text-ios-green" aria-hidden="true">lock</span>
+                  Delivered via secure encrypted form
+                </span>
+
+                <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-gutter-sm rounded-full bg-ios-blue text-light-on-primary shadow-xl hover:brightness-110 transition-transform duration-state-change active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase">SEND</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+                </button>
+              </div>
+            </form>
+          </article>
+        </section>
+
+        <!-- RIGHT BENTO COLUMN (6 Columns: Digital Business Card, Map & Availability, QR & CV) -->
+        <section aria-label="Direct Connect and Location" class="lg:col-span-6 grid grid-cols-1 md:grid-cols-12 gap-gutter-md">
+
+          <!-- 2. TOP RIGHT: DIGITAL BUSINESS CARD / QUICK CONNECT (Apple Wallet Pass Style - 12 sub-cols) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="md:col-span-12 rounded-3xl bg-light-on-primary/10 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-16 h-16 rounded-full p-0.5 bg-gradient-to-tr from-ios-blue to-light-on-primary/30 shadow-lg shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7nGxF4aAVgRR9zaB9WEUI_dRkTQJOf-ZGD3aftMYoHgB10Ajy2F-9qNYfFohTWgzOqF1yeTkz_qLsGmO0Op1GK2n-ZvIJaSFk0TeMbcy8c2NuwF7BbrUvoPQSwG1qCQJKpuNsSYvQiEz5TdYwAMMF0tW6Atak2EIormUQHNj_mOVXa4rm8wZKHXwYFRDZJuhK7y4PxtwkMBhu7KTT4jA-OlQTlC1JivJOHuD2JC3QG2vgtNB629fU9g" alt="Nadia Sherly avatar" class="w-full h-full rounded-full object-cover">
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface uppercase leading-none">
+                    NADIA SHERLY
+                  </h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                    Writer &amp; Designer
+                  </p>
+                </div>
+              </div>
+
+              <!-- Interactive Social Badges -->
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <a href="#instagram" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/70 border border-light-on-primary/15 text-dark-on-surface hover:bg-obsidian transition-colors duration-state-change">
+                  <span data-design-text-token="mono-xs" class="font-mono text-mono-xs">IG @nadiasherly</span>
+                </a>
+                <a href="#behance" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-obsidian/70 border border-light-on-primary/15 text-dark-on-surface hover:bg-obsidian transition-colors duration-state-change">
+                  <span data-design-text-token="mono-xs" class="font-mono text-mono-xs">Behance</span>
+                </a>
+                <a href="#linkedin" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-obsidian/70 border border-light-on-primary/15 text-dark-on-surface hover:bg-obsidian transition-colors duration-state-change">
+                  <span data-design-text-token="mono-xs" class="font-mono text-mono-xs">LinkedIn</span>
+                </a>
+                <a href="#facebook" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-obsidian/70 border border-light-on-primary/15 text-dark-on-surface hover:bg-obsidian transition-colors duration-state-change">
+                  <span data-design-text-token="mono-xs" class="font-mono text-mono-xs">Facebook</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Copy-to-Clipboard Pills -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm pt-gutter-xs">
+              <button type="button" data-copy="hello@nadiasherly.com" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-2xl bg-obsidian/80 border border-light-on-primary/15 text-dark-on-surface hover:bg-obsidian transition-colors duration-state-change active:scale-95">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs">EMAIL: hello@nadiasherly.com</span>
+                <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">content_copy</span>
+              </button>
+
+              <button type="button" data-copy="+62 812-XXXX-XXXX" class="flex items-center justify-between gap-gutter-sm px-gutter-md py-gutter-sm rounded-2xl bg-obsidian/80 border border-light-on-primary/15 text-dark-on-surface hover:bg-obsidian transition-colors duration-state-change active:scale-95">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs tabular-nums">PHONE: +62 812-XXXX-XXXX</span>
+                <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">content_copy</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- 3. MIDDLE RIGHT: MAP & AVAILABILITY WIDGET (Dark-Mode Apple Maps Style - 12 sub-cols) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="md:col-span-12 relative rounded-3xl bg-obsidian border border-light-on-primary/15 shadow-2xl overflow-hidden p-gutter-lg flex flex-col justify-between gap-gutter-md min-h-44">
+            <!-- Stylized Dark-Mode Map Grid SVG -->
+            <svg aria-hidden="true" class="absolute inset-0 w-full h-full opacity-30" viewBox="0 0 600 220" preserveAspectRatio="none">
+              <path d="M0 40 L600 90 M0 140 L600 110 M120 0 L90 220 M280 0 L340 220 M460 0 L420 220" stroke="#97ACC8" stroke-width="1.5" fill="none"></path>
+              <path d="M40 0 L220 220 M380 0 L560 220" stroke="#364B63" stroke-width="1" fill="none"></path>
+              <circle cx="310" cy="105" r="48" fill="#1E7CF2" opacity="0.18"></circle>
+            </svg>
+            <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-r from-obsidian/90 via-obsidian/45 to-obsidian/85"></div>
+
+            <!-- Location Pin + Title -->
+            <div class="relative z-10 flex items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-10 h-10 rounded-full bg-ios-blue text-light-on-primary flex items-center justify-center shadow-xl ring-4 ring-ios-blue/30">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                </span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-primary uppercase">APPLE MAPS // STUDIO BASE</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-on-surface uppercase">KALIMANTAN, INDONESIA</h3>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">explore</span>
+            </div>
+
+            <!-- Status Badge -->
+            <div class="relative z-10 inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-obsidian/90 backdrop-blur-xl border border-light-on-primary/15 w-fit">
+              <span class="w-2 h-2 rounded-full bg-ios-green" aria-hidden="true"></span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface uppercase tabular-nums">
+                CURRENT TIME: 21:30 (GMT+7) • RESPONDING IN ~2 HOURS
+              </span>
+            </div>
+          </article>
+
+          <!-- 4. BOTTOM RIGHT: QR CODE & QUICK ACTION CARD (12 sub-cols) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="md:col-span-12 rounded-3xl bg-light-on-primary/10 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+            <!-- Stylized Dark QR Code + Label -->
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-20 h-20 rounded-2xl bg-obsidian border border-light-on-primary/20 p-gutter-xs shadow-xl shrink-0 flex items-center justify-center">
+                <svg class="w-full h-full text-dark-on-surface" viewBox="0 0 36 36" fill="currentColor" aria-label="Contact QR Code">
+                  <rect x="2" y="2" width="10" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                  <rect x="5" y="5" width="4" height="4"></rect>
+                  <rect x="24" y="2" width="10" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                  <rect x="27" y="5" width="4" height="4"></rect>
+                  <rect x="2" y="24" width="10" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                  <rect x="5" y="27" width="4" height="4"></rect>
+                  <rect x="16" y="4" width="4" height="4"></rect>
+                  <rect x="16" y="12" width="4" height="4"></rect>
+                  <rect x="12" y="16" width="4" height="4"></rect>
+                  <rect x="20" y="16" width="4" height="4"></rect>
+                  <rect x="28" y="16" width="4" height="4"></rect>
+                  <rect x="16" y="24" width="4" height="4"></rect>
+                  <rect x="24" y="24" width="4" height="4"></rect>
+                  <rect x="28" y="28" width="4" height="4"></rect>
+                </svg>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-on-surface uppercase">SCAN TO SAVE CONTACT</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Instant vCard for iOS &amp; Android</span>
+              </div>
+            </div>
+
+            <!-- DOWNLOAD CV / RESUME Pill Button -->
+            <button id="cvBtn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-obsidian border border-light-on-primary/25 text-dark-on-surface shadow-xl hover:bg-dark-surface-container-high transition-transform duration-state-change active:scale-95 shrink-0">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">DOWNLOAD CV / RESUME</span>
+              <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">download</span>
+            </button>
+          </article>
+
+        </section>
+
+      </main>
+
+      <!-- BOTTOM FOOTER PILL -->
+      <footer class="w-full rounded-full bg-obsidian/95 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl px-gutter-xl py-gutter-md flex items-center justify-center text-center">
+        <p data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface uppercase tracking-widest">
+          LET&#39;S CREATE SOMETHING EXTRAORDINARY TOGETHER // GET IN TOUCH
+        </p>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- Interactive Form & Copy Feedback Script -->
+  <script>
+    (function () {
+      var form = document.getElementById('contactForm');
+      var status = document.getElementById('formStatus');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.textContent = 'Message queued — Nadia replies within ~2 hours.';
+          form.reset();
+        });
+      }
+      var copyBtns = document.querySelectorAll('[data-copy]');
+      copyBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var icon = btn.querySelector('.material-symbols-outlined');
+          if (icon) {
+            icon.textContent = 'check';
+            setTimeout(function () { icon.textContent = 'content_copy'; }, 1500);
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

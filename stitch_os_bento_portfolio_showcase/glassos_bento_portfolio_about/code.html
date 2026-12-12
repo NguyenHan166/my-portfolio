@@ -1,0 +1,471 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Kai Vanderbilt | GlassOS Bento Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian': '#0D0E12',
+        'slate-backdrop': '#141D26',
+        'slate-glow': '#2A3E52',
+        'ios-blue': '#0A66D6',
+        'ios-green': '#34C759',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0E1A38',
+        'light-on-primary-container': '#7783A7',
+        'light-secondary': '#4C6079',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCE1FF',
+        'light-on-secondary-container': '#50647D',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#311303',
+        'light-on-tertiary-container': '#AA785F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F2FBFD',
+        'light-on-background': '#151D1F',
+        'light-surface': '#F2FBFD',
+        'light-surface-dim': '#D3DCDE',
+        'light-surface-bright': '#F2FBFD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#ECF5F7',
+        'light-surface-container': '#E7EFF1',
+        'light-surface-container-high': '#E1EAEC',
+        'light-surface-container-highest': '#DBE4E6',
+        'light-on-surface': '#151D1F',
+        'light-surface-variant': '#E2E2EB',
+        'light-on-surface-variant': '#45464E',
+        'light-outline': '#76777E',
+        'light-outline-variant': '#C6C6CE',
+        'dark-primary': '#BAC6EC',
+        'dark-on-primary': '#242F4E',
+        'dark-primary-container': '#051230',
+        'dark-on-primary-container': '#727DA1',
+        'dark-secondary': '#B3C8E5',
+        'dark-on-secondary': '#1D3249',
+        'dark-secondary-container': '#364B63',
+        'dark-on-secondary-container': '#A5BAD7',
+        'dark-tertiary': '#F4BA9D',
+        'dark-on-tertiary': '#4B2713',
+        'dark-tertiary-container': '#270B00',
+        'dark-on-tertiary-container': '#A4735A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0C1516',
+        'dark-on-background': '#DBE4E6',
+        'dark-surface': '#0D0E12',
+        'dark-surface-dim': '#071011',
+        'dark-surface-bright': '#323B3C',
+        'dark-surface-container-lowest': '#071011',
+        'dark-surface-container-low': '#151D1F',
+        'dark-surface-container': '#192123',
+        'dark-surface-container-high': '#232B2D',
+        'dark-surface-container-highest': '#2E3638',
+        'dark-on-surface': '#F4F6F8',
+        'dark-surface-variant': '#45464E',
+        'dark-on-surface-variant': '#C6C6CE',
+        'dark-outline': '#8F9098',
+        'dark-outline-variant': '#45464E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        '3xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Bebas Neue"', 'sans-serif'],
+        'headline': ['"Bebas Neue"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '42px', letterSpacing: '1.2px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '2.5px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '2.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '500' }],
+        'mono-xs': ['9px', { lineHeight: '12px', letterSpacing: '1.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Outfit:wght@400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-slate-backdrop text-dark-on-surface font-body antialiased selection:bg-ios-blue selection:text-light-on-primary">
+
+  <!-- Atmospheric Blurred Slate-Blue & Charcoal Backdrop -->
+  <div class="relative min-h-[1024px] w-full overflow-x-hidden bg-gradient-to-br from-slate-backdrop via-dark-surface-container-low to-obsidian flex flex-col items-center justify-center p-gutter-lg lg:p-page-margin" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Subtle Ambient Glass Reflections -->
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden">
+      <div class="absolute -top-32 -left-24 w-96 h-96 rounded-full bg-slate-glow/50 blur-3xl"></div>
+      <div class="absolute top-1/3 right-0 w-96 h-96 rounded-full bg-dark-secondary-container/40 blur-3xl"></div>
+      <div class="absolute -bottom-24 left-1/3 w-96 h-96 rounded-full bg-dark-primary-container/60 blur-3xl"></div>
+    </div>
+
+    <!-- Main 1440px Desktop Artboard Container -->
+    <div class="relative z-10 w-full max-w-7xl mx-auto flex flex-col gap-gutter-md">
+
+      <!-- 1. TOP FLOATING NAVIGATION BAR (Exact Shell Parity with ABOUT Active) -->
+      <header class="w-full rounded-full bg-obsidian/90 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-md">
+        <!-- Left Hamburger Menu -->
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-on-primary/5 hover:bg-light-on-primary/10 text-dark-on-surface transition-transform duration-state-change ease-state-change active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+          <span class="material-symbols-outlined text-title-md">menu</span>
+        </button>
+
+        <!-- Center Spaced Uppercase Links (ABOUT Active with Glowing Underline) -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../portfolio-bento/GlassOSPortfolio.html" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant uppercase hover:text-dark-on-surface transition-colors duration-state-change py-gutter-xs">HOME</a>
+          <a href="#about" aria-current="page" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface uppercase border-b-2 border-ios-blue shadow-lg py-gutter-xs">ABOUT</a>
+          <a href="#projects" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant uppercase hover:text-dark-on-surface transition-colors duration-state-change py-gutter-xs">PROJECTS</a>
+          <a href="#design" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant uppercase hover:text-dark-on-surface transition-colors duration-state-change py-gutter-xs">DESIGN</a>
+          <a href="#contact" data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface-variant uppercase hover:text-dark-on-surface transition-colors duration-state-change py-gutter-xs">CONTACT</a>
+        </nav>
+
+        <!-- Right Portfolio Badge + 3 macOS Dots -->
+        <div class="flex items-center gap-gutter-md">
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-on-primary/10 border border-light-on-primary/15 text-dark-on-surface">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">PORTFOLIO</span>
+          </span>
+          <div class="hidden sm:flex items-center gap-gutter-xs" aria-hidden="true">
+            <span class="w-3 h-3 rounded-full bg-light-on-primary/25 border border-light-on-primary/20"></span>
+            <span class="w-3 h-3 rounded-full bg-light-on-primary/25 border border-light-on-primary/20"></span>
+            <span class="w-3 h-3 rounded-full bg-light-on-primary/40 border border-light-on-primary/30"></span>
+          </div>
+        </div>
+      </header>
+
+      <!-- MAIN "ABOUT" BENTO DASHBOARD -->
+      <main id="about" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-stretch">
+
+        <!-- LEFT SIDEBAR: FLOATING VERTICAL EDITING TOOLBAR DOCK (Exact Shell Parity) -->
+        <aside aria-label="Photo Editor Dock" class="lg:col-span-1 flex lg:flex-col items-center justify-between gap-gutter-sm">
+          <div class="w-full lg:w-16 rounded-full bg-obsidian/75 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl py-gutter-md px-gutter-sm flex lg:flex-col items-center justify-between gap-gutter-md flex-1">
+            <button type="button" aria-label="Typography tool" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span data-design-text-token="title-md" class="font-title text-title-md">Aa</span>
+            </button>
+            <button type="button" aria-label="Loop mode" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">all_inclusive</span>
+            </button>
+            <button type="button" aria-label="Toggle layout grid" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">grid_view</span>
+            </button>
+            <button type="button" aria-label="Adjust brightness" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">brightness_6</span>
+            </button>
+            <button type="button" aria-label="Adjust contrast" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">contrast</span>
+            </button>
+            <button type="button" aria-label="Inspect layers" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">layers</span>
+            </button>
+            <button type="button" aria-label="Camera shutter" class="w-10 h-10 rounded-full flex items-center justify-center text-dark-on-surface-variant hover:text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md">camera</span>
+            </button>
+          </div>
+
+          <button type="button" aria-label="Biometric identity unlock" class="w-14 h-14 lg:w-16 lg:h-16 rounded-2xl bg-obsidian/80 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl flex items-center justify-center text-dark-on-surface hover:bg-light-on-primary/10 transition-transform duration-state-change active:scale-95">
+            <span class="material-symbols-outlined text-headline-sm">fingerprint</span>
+          </button>
+        </aside>
+
+        <!-- 1. LEFT/CENTER HERO PROFILE CARD -->
+        <section aria-label="About Profile Card" class="lg:col-span-5 flex flex-col">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="relative flex-1 min-h-96 rounded-3xl bg-obsidian border border-light-on-primary/15 shadow-2xl overflow-hidden flex flex-col justify-between p-gutter-lg">
+            <!-- Cut-out / Layered Portrait Framing -->
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2Kltvj1quMFXEjb_c3LRwq01r6sDNUDU_szQFCKD_eBKbOio8XNDKdMYy19iMzwq1UBl13BYAteVPuUS7w8vxw8RPtAL0H5SvCEO94ULAVW6jKhKPcA_RnebwfOpswa45IEYrFYv4EtlTQpkSj5DluFj35yd_6982QUSirymurvdw-1ZmOpMPdLIYluMPSpNTjUUpPQv_Hf56Fi5AxJEMytk1u6WS96RmFm3dB3f3Ap7QK6LhAzM" alt="Portrait of Kai Vanderbilt" class="absolute inset-0 w-full h-full object-cover object-top">
+            <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-b from-obsidian/80 via-obsidian/20 to-obsidian/95"></div>
+
+            <!-- Top Header: ABOUT ME + Subtext + Floating iOS Status Badge -->
+            <header class="relative z-10 flex items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface uppercase leading-none">
+                  ABOUT ME
+                </h1>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">
+                  Based in Tokyo • Writer &amp; Graphic Designer
+                </p>
+              </div>
+
+              <!-- Floating iOS-style Status Badge -->
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-obsidian/85 backdrop-blur-xl border border-light-on-primary/20 shadow-lg shrink-0">
+                <span class="w-2 h-2 rounded-full bg-ios-green" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface uppercase">ONLINE // CREATIVE</span>
+              </span>
+            </header>
+
+            <!-- Layered Bottom Card: Personal Quote Badge + Handwritten Digital Ink Signature -->
+            <div class="relative z-10 mt-auto rounded-2xl bg-obsidian/80 backdrop-blur-xl border border-light-on-primary/20 shadow-2xl p-gutter-md flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-primary uppercase">MANIFESTO // 01</span>
+                <p data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface uppercase text-balance">
+                  WORDS ARE MY CANVAS, PIXELS ARE MY VOICE
+                </p>
+              </div>
+
+              <!-- Handwritten Digital Ink Signature SVG -->
+              <div class="shrink-0 flex flex-col items-end" aria-label="Digital ink signature">
+                <svg class="w-24 h-12 text-dark-on-surface" viewBox="0 0 120 50" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 38 C16 14, 22 10, 20 36 C26 24, 34 18, 36 32 C38 38, 44 20, 48 28 C52 34, 60 16, 66 26 C72 34, 82 22, 92 26 C98 28, 106 20, 112 22"></path>
+                  <path d="M18 42 C42 38, 78 36, 108 38" stroke-width="1.2" opacity="0.65"></path>
+                </svg>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- RIGHT BENTO COLUMN -->
+        <section aria-label="Skills, Timeline, and Inspiration" class="lg:col-span-6 grid grid-cols-1 md:grid-cols-12 gap-gutter-md">
+
+          <!-- 2. UPPER RIGHT: SKILLS & TOOLS WIDGET (iOS Control Center Style) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="md:col-span-12 rounded-3xl bg-light-on-primary/10 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-on-surface uppercase">SKILLS &amp; CRAFT</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">Control Center Proficiency Sliders</p>
+              </div>
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/70 border border-light-on-primary/15">
+                <span class="material-symbols-outlined text-body-sm text-dark-primary" aria-hidden="true">tune</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface uppercase">4 CORE</span>
+              </span>
+            </header>
+
+            <!-- 4 iOS-Style Vertical Slider Bars -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+              <!-- Slider 1: 90% -->
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <div class="relative w-full h-36 rounded-2xl bg-obsidian/80 border border-light-on-primary/15 overflow-hidden flex flex-col justify-end shadow-inner">
+                  <div class="w-full h-5/6 bg-gradient-to-t from-dark-primary-container to-ios-blue rounded-t-xl flex flex-col items-center justify-between p-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary tabular-nums">90%</span>
+                    <span class="material-symbols-outlined text-title-md text-light-on-primary" aria-hidden="true">edit_note</span>
+                  </div>
+                </div>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface text-center uppercase leading-tight">COPYWRITING / CREATIVE WRITING</span>
+              </div>
+
+              <!-- Slider 2: 85% -->
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <div class="relative w-full h-36 rounded-2xl bg-obsidian/80 border border-light-on-primary/15 overflow-hidden flex flex-col justify-end shadow-inner">
+                  <div class="w-full h-4/5 bg-gradient-to-t from-dark-primary-container to-dark-secondary-container rounded-t-xl flex flex-col items-center justify-between p-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary tabular-nums">85%</span>
+                    <span class="material-symbols-outlined text-title-md text-light-on-primary" aria-hidden="true">palette</span>
+                  </div>
+                </div>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface text-center uppercase leading-tight">GRAPHIC DESIGN / POSTER ART</span>
+              </div>
+
+              <!-- Slider 3: 75% -->
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <div class="relative w-full h-36 rounded-2xl bg-obsidian/80 border border-light-on-primary/15 overflow-hidden flex flex-col justify-end shadow-inner">
+                  <div class="w-full h-3/4 bg-gradient-to-t from-dark-primary-container to-slate-glow rounded-t-xl flex flex-col items-center justify-between p-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary tabular-nums">75%</span>
+                    <span class="material-symbols-outlined text-title-md text-light-on-primary" aria-hidden="true">devices</span>
+                  </div>
+                </div>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface text-center uppercase leading-tight">UI/UX &amp; WEB INTERFACE</span>
+              </div>
+
+              <!-- Slider 4: 80% -->
+              <div class="flex flex-col items-center gap-gutter-xs">
+                <div class="relative w-full h-36 rounded-2xl bg-obsidian/80 border border-light-on-primary/15 overflow-hidden flex flex-col justify-end shadow-inner">
+                  <div class="w-full h-4/5 bg-gradient-to-t from-slate-glow to-dark-secondary-container rounded-t-xl flex flex-col items-center justify-between p-gutter-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary tabular-nums">80%</span>
+                    <span class="material-symbols-outlined text-title-md text-light-on-primary" aria-hidden="true">auto_awesome</span>
+                  </div>
+                </div>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface text-center uppercase leading-tight">BRAND IDENTITY</span>
+              </div>
+            </div>
+
+            <!-- Software Badges Styled as App Icons with Glass Reflection -->
+            <div class="pt-gutter-sm border-t border-light-on-primary/10 flex flex-wrap items-center justify-between gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase">TOOLKIT</span>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <div class="w-11 h-11 rounded-xl bg-gradient-to-b from-light-on-primary/20 to-obsidian/90 border border-light-on-primary/25 shadow-lg flex flex-col items-center justify-center" title="Adobe Photoshop">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Ps</span>
+                </div>
+                <div class="w-11 h-11 rounded-xl bg-gradient-to-b from-light-on-primary/20 to-obsidian/90 border border-light-on-primary/25 shadow-lg flex flex-col items-center justify-center" title="Figma">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Fg</span>
+                </div>
+                <div class="w-11 h-11 rounded-xl bg-gradient-to-b from-light-on-primary/20 to-obsidian/90 border border-light-on-primary/25 shadow-lg flex flex-col items-center justify-center" title="Adobe Illustrator">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Ai</span>
+                </div>
+                <div class="w-11 h-11 rounded-xl bg-gradient-to-b from-light-on-primary/20 to-obsidian/90 border border-light-on-primary/25 shadow-lg flex flex-col items-center justify-center" title="Adobe InDesign">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Id</span>
+                </div>
+                <div class="w-11 h-11 rounded-xl bg-gradient-to-b from-light-on-primary/20 to-obsidian/90 border border-light-on-primary/25 shadow-lg flex flex-col items-center justify-center" title="VS Code">
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">VS</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. LOWER RIGHT LEFT: EXPERIENCE & MILESTONES TIMELINE -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="md:col-span-7 rounded-3xl bg-obsidian/90 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-on-surface uppercase">TIMELINE</h2>
+              <span class="material-symbols-outlined text-title-md text-dark-on-surface-variant" aria-hidden="true">movie_edit</span>
+            </header>
+
+            <!-- Vertical Tracker Cards with Subtle Glowing Dot Connectors -->
+            <div class="relative flex flex-col gap-gutter-sm pl-gutter-md border-l border-light-on-primary/20">
+              <!-- Milestone 1 -->
+              <div class="relative rounded-2xl bg-light-on-primary/5 border border-light-on-primary/10 p-gutter-sm flex flex-col gap-gutter-xs">
+                <span aria-hidden="true" class="absolute -left-5 top-4 w-2.5 h-2.5 rounded-full bg-ios-blue ring-4 ring-obsidian"></span>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-primary uppercase tabular-nums">2024 - PRESENT</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Lead Creative Writer &amp; Designer</p>
+              </div>
+
+              <!-- Milestone 2 -->
+              <div class="relative rounded-2xl bg-light-on-primary/5 border border-light-on-primary/10 p-gutter-sm flex flex-col gap-gutter-xs">
+                <span aria-hidden="true" class="absolute -left-5 top-4 w-2.5 h-2.5 rounded-full bg-dark-secondary ring-4 ring-obsidian"></span>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase tabular-nums">2022 - 2024</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Freelance Visual Designer</p>
+              </div>
+
+              <!-- Milestone 3 -->
+              <div class="relative rounded-2xl bg-light-on-primary/5 border border-light-on-primary/10 p-gutter-sm flex flex-col gap-gutter-xs">
+                <span aria-hidden="true" class="absolute -left-5 top-4 w-2.5 h-2.5 rounded-full bg-dark-outline ring-4 ring-obsidian"></span>
+                <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase tabular-nums">2020 - 2022</span>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface">Content &amp; Graphic Specialist</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. LOWER RIGHT RIGHT: HOBBIES & INTERESTS WIDGET (iOS Music Player & Media Card) -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="md:col-span-5 rounded-3xl bg-light-on-primary/10 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-xs">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant uppercase">NOW PLAYING // INSPIRATION</span>
+              <span class="material-symbols-outlined text-body-md text-ios-green" aria-hidden="true">graphic_eq</span>
+            </header>
+
+            <!-- Album Art + Audio Wave -->
+            <div class="flex items-center gap-gutter-sm">
+              <div class="w-14 h-14 shrink-0 rounded-xl overflow-hidden border border-light-on-primary/20 shadow-lg">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBrYg4g6P9m-wGbMYA52pfifrRqlcKNRxk5k7Sgu_eGeIP3hK-1JuB-P7qE0c4ac_RYj36tHVnplsTHvUAQmiUs6QZ-CWOP0TU38BIs4RDJYu1V9VVNKlM-Alym7oIvZSw9BLILRY7yU4WMfri2ynUbQ90qiOIMEShztAz-7lPtkk-gg8_W0ZGiJCdcWAtXfR6FlR1dQ5y2SSam9kRLTs5am2dT81YSyYhWZDbeq5DhfywSE1Ef" alt="Studio inspiration cover" class="w-full h-full object-cover">
+              </div>
+              <div class="flex flex-col gap-gutter-xs flex-1">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">Midnight Studio</span>
+                <!-- Minimalist Audio Wave Bars -->
+                <div class="flex items-end gap-gutter-xs h-4" aria-hidden="true">
+                  <span class="w-1 h-2 rounded-full bg-dark-primary"></span>
+                  <span class="w-1 h-4 rounded-full bg-ios-blue"></span>
+                  <span class="w-1 h-3 rounded-full bg-dark-primary"></span>
+                  <span class="w-1 h-4 rounded-full bg-dark-on-surface"></span>
+                  <span class="w-1 h-2 rounded-full bg-dark-primary"></span>
+                  <span class="w-1 h-3 rounded-full bg-ios-blue"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Play/Pause Media Controls -->
+            <div class="flex items-center justify-center gap-gutter-md py-gutter-xs rounded-2xl bg-obsidian/70 border border-light-on-primary/10">
+              <button type="button" aria-label="Previous track" class="text-dark-on-surface-variant hover:text-dark-on-surface">
+                <span class="material-symbols-outlined text-title-md">skip_previous</span>
+              </button>
+              <button type="button" id="playToggle" aria-label="Play or pause inspiration audio" class="w-9 h-9 rounded-full bg-light-on-primary text-obsidian flex items-center justify-center shadow-lg transition-transform duration-state-change active:scale-95">
+                <span class="material-symbols-outlined text-title-md" id="playIcon">pause</span>
+              </button>
+              <button type="button" aria-label="Next track" class="text-dark-on-surface-variant hover:text-dark-on-surface">
+                <span class="material-symbols-outlined text-title-md">skip_next</span>
+              </button>
+            </div>
+
+            <!-- Interest Tags -->
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/75 border border-light-on-primary/15 text-dark-on-surface">Poetry</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/75 border border-light-on-primary/15 text-dark-on-surface">Indie Music</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/75 border border-light-on-primary/15 text-dark-on-surface">Late-night Photography</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/75 border border-light-on-primary/15 text-dark-on-surface">Design Research</span>
+            </div>
+          </article>
+
+        </section>
+
+      </main>
+
+      <!-- BOTTOM FOOTER PILL -->
+      <footer id="contact" class="w-full rounded-full bg-obsidian/95 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl px-gutter-xl py-gutter-md flex items-center justify-center text-center">
+        <p data-design-text-token="label-lg" class="font-label text-label-lg text-dark-on-surface uppercase tracking-widest">
+          TETAP BERSYAIR MESKIPUN SIBUK // CREATING WITH PURPOSE
+        </p>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- Interactive Media Toggle Script -->
+  <script>
+    (function () {
+      var playBtn = document.getElementById('playToggle');
+      var playIcon = document.getElementById('playIcon');
+      if (playBtn && playIcon) {
+        playBtn.addEventListener('click', function () {
+          playIcon.textContent = playIcon.textContent.trim() === 'pause' ? 'play_arrow' : 'pause';
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

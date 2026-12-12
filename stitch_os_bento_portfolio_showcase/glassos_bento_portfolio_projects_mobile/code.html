@@ -1,0 +1,376 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Kai Vanderbilt | GlassOS Bento Portfolio (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'obsidian': '#0D0E12',
+        'slate-backdrop': '#141D26',
+        'slate-glow': '#2A3E52',
+        'ios-blue': '#0A66D6',
+        'ios-green': '#34C759',
+        'light-primary': '#000000',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0E1A38',
+        'light-on-primary-container': '#7783A7',
+        'light-secondary': '#4C6079',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCE1FF',
+        'light-on-secondary-container': '#50647D',
+        'light-tertiary': '#000000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#311303',
+        'light-on-tertiary-container': '#AA785F',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F2FBFD',
+        'light-on-background': '#151D1F',
+        'light-surface': '#F2FBFD',
+        'light-surface-dim': '#D3DCDE',
+        'light-surface-bright': '#F2FBFD',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#ECF5F7',
+        'light-surface-container': '#E7EFF1',
+        'light-surface-container-high': '#E1EAEC',
+        'light-surface-container-highest': '#DBE4E6',
+        'light-on-surface': '#151D1F',
+        'light-surface-variant': '#E2E2EB',
+        'light-on-surface-variant': '#45464E',
+        'light-outline': '#76777E',
+        'light-outline-variant': '#C6C6CE',
+        'dark-primary': '#BAC6EC',
+        'dark-on-primary': '#242F4E',
+        'dark-primary-container': '#051230',
+        'dark-on-primary-container': '#727DA1',
+        'dark-secondary': '#B3C8E5',
+        'dark-on-secondary': '#1D3249',
+        'dark-secondary-container': '#364B63',
+        'dark-on-secondary-container': '#A5BAD7',
+        'dark-tertiary': '#F4BA9D',
+        'dark-on-tertiary': '#4B2713',
+        'dark-tertiary-container': '#270B00',
+        'dark-on-tertiary-container': '#A4735A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0C1516',
+        'dark-on-background': '#DBE4E6',
+        'dark-surface': '#0D0E12',
+        'dark-surface-dim': '#071011',
+        'dark-surface-bright': '#323B3C',
+        'dark-surface-container-lowest': '#071011',
+        'dark-surface-container-low': '#151D1F',
+        'dark-surface-container': '#192123',
+        'dark-surface-container-high': '#232B2D',
+        'dark-surface-container-highest': '#2E3638',
+        'dark-on-surface': '#F4F6F8',
+        'dark-surface-variant': '#45464E',
+        'dark-on-surface-variant': '#C6C6CE',
+        'dark-outline': '#8F9098',
+        'dark-outline-variant': '#45464E',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '28px',
+        '3xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Bebas Neue"', 'sans-serif'],
+        'headline': ['"Bebas Neue"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Outfit"', 'sans-serif'],
+        'label': ['"Outfit"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '64px', letterSpacing: '1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '1px', fontWeight: '400' }],
+        'headline-lg': ['40px', { lineHeight: '42px', letterSpacing: '1.2px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0.8px', fontWeight: '400' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '2.5px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.5px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '16px', letterSpacing: '2.5px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '500' }],
+        'mono-xs': ['9px', { lineHeight: '12px', letterSpacing: '1.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Outfit:wght@400;500;600&amp;family=Source+Code+Pro:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-slate-backdrop text-dark-on-surface font-body antialiased selection:bg-ios-blue selection:text-light-on-primary">
+
+  <!-- Atmospheric Blurred Slate-Blue & Charcoal Backdrop (390px Mobile) -->
+  <div class="relative min-h-[884px] w-full overflow-x-hidden bg-gradient-to-b from-slate-backdrop via-dark-surface-container-low to-obsidian flex flex-col items-center p-gutter-sm" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Subtle Ambient Glass Reflections -->
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden">
+      <div class="absolute -top-20 -left-16 w-72 h-72 rounded-full bg-slate-glow/50 blur-3xl"></div>
+      <div class="absolute top-1/3 -right-16 w-72 h-72 rounded-full bg-dark-secondary-container/40 blur-3xl"></div>
+      <div class="absolute bottom-0 left-1/4 w-72 h-72 rounded-full bg-dark-primary-container/60 blur-3xl"></div>
+    </div>
+
+    <!-- Mobile Artboard Container -->
+    <div class="relative z-10 w-full max-w-sm mx-auto flex flex-col gap-gutter-sm">
+
+      <!-- TOP NAVIGATION BAR (PROJECTS Active) -->
+      <header class="w-full rounded-full bg-obsidian/90 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl px-gutter-md py-gutter-xs flex items-center justify-between gap-gutter-xs">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-on-primary/5 text-dark-on-surface shrink-0">
+          <span class="material-symbols-outlined text-title-md">menu</span>
+        </button>
+
+        <nav aria-label="Mobile Navigation" class="flex items-center gap-gutter-sm flex-1 overflow-x-auto px-gutter-xs">
+          <a href="../portfolio-bento-mobile/GlassOSPortfolioMobile.html" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase py-gutter-xs shrink-0">HOME</a>
+          <a href="../about-bento-mobile/GlassOSAboutMobile.html" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase py-gutter-xs shrink-0">ABOUT</a>
+          <a href="#projects" aria-current="page" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface uppercase border-b-2 border-ios-blue py-gutter-xs shrink-0">PROJECTS</a>
+          <a href="#design" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase py-gutter-xs shrink-0">DESIGN</a>
+          <a href="#contact" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant uppercase py-gutter-xs shrink-0">CONTACT</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-xs shrink-0" aria-hidden="true">
+          <span class="w-2 h-2 rounded-full bg-light-on-primary/25"></span>
+          <span class="w-2 h-2 rounded-full bg-light-on-primary/25"></span>
+          <span class="w-2 h-2 rounded-full bg-light-on-primary/45"></span>
+        </div>
+      </header>
+
+      <!-- MAIN PROJECTS CONTENT -->
+      <main id="projects" class="flex flex-col gap-gutter-sm">
+
+        <!-- 1. FILTER BAR & SEARCH -->
+        <section aria-label="Project Filter Controls" class="w-full rounded-3xl bg-obsidian/85 backdrop-blur-xl border border-light-on-primary/15 shadow-xl p-gutter-sm flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between gap-gutter-xs">
+            <div class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/5 border border-light-on-primary/15 text-dark-on-surface-variant flex-1">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">search</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase">SEARCH PROJECTS</span>
+            </div>
+            <div class="inline-flex items-center rounded-full bg-light-on-primary/5 border border-light-on-primary/15 p-gutter-xs gap-gutter-xs shrink-0">
+              <button type="button" aria-label="Grid view" class="w-6 h-6 rounded-full bg-light-on-primary/15 text-dark-on-surface flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-sm">grid_view</span>
+              </button>
+              <button type="button" aria-label="List view" class="w-6 h-6 rounded-full text-dark-on-surface-variant flex items-center justify-center">
+                <span class="material-symbols-outlined text-body-sm">view_list</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Scrollable Filter Pills -->
+          <div class="flex items-center gap-gutter-xs overflow-x-auto py-gutter-xs" role="tablist" aria-label="Filter projects">
+            <button type="button" data-filter="all" class="px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary text-obsidian shrink-0">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase">[ ALL PROJECTS ]</span>
+            </button>
+            <button type="button" data-filter="web" class="px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/5 text-dark-on-surface-variant border border-light-on-primary/10 shrink-0">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase">WEB DESIGN</span>
+            </button>
+            <button type="button" data-filter="branding" class="px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/5 text-dark-on-surface-variant border border-light-on-primary/10 shrink-0">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase">BRANDING</span>
+            </button>
+            <button type="button" data-filter="writing" class="px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/5 text-dark-on-surface-variant border border-light-on-primary/10 shrink-0">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase">CREATIVE WRITING</span>
+            </button>
+            <button type="button" data-filter="editorial" class="px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/5 text-dark-on-surface-variant border border-light-on-primary/10 shrink-0">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase">EDITORIAL</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- 2. QUICK STATS WIDGET + BLUE SELECTION TOOLTIP -->
+        <section aria-label="Project Metrics" class="rounded-3xl bg-obsidian/90 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="grid grid-cols-3 gap-gutter-xs text-center">
+            <div class="rounded-2xl bg-light-on-primary/5 border border-light-on-primary/10 p-gutter-sm flex flex-col gap-gutter-xs">
+              <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-dark-on-surface tabular-nums leading-none">24+</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant">Completed</span>
+            </div>
+            <div class="rounded-2xl bg-light-on-primary/5 border border-light-on-primary/10 p-gutter-sm flex flex-col gap-gutter-xs">
+              <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-dark-on-surface tabular-nums leading-none">15+</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant">Clients</span>
+            </div>
+            <div class="rounded-2xl bg-light-on-primary/5 border border-light-on-primary/10 p-gutter-sm flex flex-col gap-gutter-xs">
+              <span data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-dark-on-surface tabular-nums leading-none">3+</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface-variant">Years</span>
+            </div>
+          </div>
+
+          <div class="relative rounded-xl bg-ios-blue px-gutter-md py-gutter-xs shadow-lg flex items-center justify-center text-center">
+            <span aria-hidden="true" class="absolute -top-1.5 -left-1 flex flex-col items-center">
+              <span class="w-2 h-2 rounded-full bg-ios-blue border-2 border-light-on-primary"></span>
+              <span class="w-0.5 h-3 bg-ios-blue"></span>
+            </span>
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-light-on-primary uppercase">Select Projects to Filter</span>
+            <span aria-hidden="true" class="absolute -bottom-1.5 -right-1 flex flex-col items-center">
+              <span class="w-0.5 h-3 bg-ios-blue"></span>
+              <span class="w-2 h-2 rounded-full bg-ios-blue border-2 border-light-on-primary"></span>
+            </span>
+          </div>
+        </section>
+
+        <!-- 3. STACKED PROJECT CARDS -->
+        <!-- Project 1 (Featured) -->
+        <article data-project-card data-category="web" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-3xl bg-obsidian/95 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl overflow-hidden flex flex-col">
+          <div class="relative h-44 w-full overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDD9tv5lE4-e3u5pYsECUC9FQQ_wqd0k13mgcG4QLAC0vYtD5rDdvH9wu0XKIVdA0x7LdN9Xt64yFI9pB5q2-N6FWZFzimMh9Y1McUG_UetnKjZsH4-UdWvlWUkBNx1EaJXhvVHD6cQcaoLyeqTXtQ55DdhJMLphENyirA9sqMewrPUjTt6jMtZspAvgRKnaoZn5vWDohFb9P_gYzM3vMVtm8c9TrVoGG4M2MAX_JCQeXTK-QDz" alt="Portfolio Web Design mockup" class="w-full h-full object-cover">
+            <div aria-hidden="true" class="absolute inset-0 bg-gradient-to-t from-obsidian via-obsidian/20 to-transparent"></div>
+            <div class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/90 backdrop-blur-xl border border-light-on-primary/20">
+              <span class="w-2 h-2 rounded-full bg-ios-green" aria-hidden="true"></span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface uppercase tabular-nums">Status: Live // 2024</span>
+            </div>
+            <a href="#case-study-1" class="absolute top-3 right-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-ios-blue text-light-on-primary shadow">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs uppercase">VIEW CASE STUDY</span>
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">ios_share</span>
+            </a>
+          </div>
+          <div class="p-gutter-md flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-dark-on-surface uppercase leading-none">
+              01 / PORTFOLIO WEB DESIGN
+            </h2>
+            <div class="flex flex-wrap items-center gap-gutter-xs pt-gutter-xs">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/10 border border-light-on-primary/15 text-dark-on-surface">UI/UX</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/10 border border-light-on-primary/15 text-dark-on-surface">Tailwind CSS</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-light-on-primary/10 border border-light-on-primary/15 text-dark-on-surface">Figma</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article data-project-card data-category="editorial writing" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-3xl bg-light-on-primary/10 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-md flex items-center gap-gutter-sm">
+          <div class="w-24 h-24 shrink-0 rounded-2xl overflow-hidden border border-light-on-primary/15">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA7nJm_ESd-mcHrFosjoTcgwjXT1LhKxjxvEN-VmkshCjw7dgOSg_gCkrPJHduu0ctlI3puzCg5Zo8Aj9Wobu7UugvUoaxJ-EfhZ1kHnukS2K9EEn7QBwTwUoDPtePYU97LWeEdZFnHew9xJ46N4yGStPt1Fowl3h5BwKL4vVDxXGj23aX5_nGE_-xSVnnrIj2zFQaupw5zFVpe-iFrZVSAIkpYU6PRZ7lhvYFQnrsvPQ4Bjyym" alt="Poetry and book design editorial spread" class="w-full h-full object-cover">
+          </div>
+          <div class="flex flex-col gap-gutter-xs flex-1">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-on-surface uppercase leading-tight">
+              02 / POETRY &amp; BOOK DESIGN
+            </h2>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/75 border border-light-on-primary/15 text-dark-on-surface">Typography</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/75 border border-light-on-primary/15 text-dark-on-surface">Editorial</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/75 border border-light-on-primary/15 text-dark-on-surface">Print Art</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article data-project-card data-category="branding" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-3xl bg-light-on-primary/10 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-md flex items-center gap-gutter-sm">
+          <div class="w-24 h-24 shrink-0 rounded-2xl overflow-hidden border border-light-on-primary/15">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeKcQFoV44jEpNQIDj7Vp-Od88POMfcqF7SOHvHO7MA1iMkq1gbKiCeqyAjI8rTgGU9NFwtbT2__eLV-CEoDfESojBSvB2apZ-5aH5xUW-JbnEYApowLGMzHxWy8CadnzzgsGGbQgj_w-uynSFuRMSZZH6bxd1b7bfxKsV6RDxhOqDmhe2jeZjXhhatxjK69vZwcOV5RrWzo88sF7vrkbzYs8cGd-721N292GjLvEivShZB2Uogwo" alt="Brand identity system stationery mockup" class="w-full h-full object-cover">
+          </div>
+          <div class="flex flex-col gap-gutter-xs flex-1">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-on-surface uppercase leading-tight">
+              03 / BRAND IDENTITY SYSTEM
+            </h2>
+            <div class="flex flex-wrap items-center gap-gutter-xs">
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/75 border border-light-on-primary/15 text-dark-on-surface">Logo</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/75 border border-light-on-primary/15 text-dark-on-surface">Style Guide</span>
+              <span data-design-text-token="mono-xs" class="font-mono text-mono-xs px-gutter-sm py-gutter-xs rounded-full bg-obsidian/75 border border-light-on-primary/15 text-dark-on-surface">Visual Identity</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article data-project-card data-category="branding writing" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-3xl bg-obsidian/90 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-dark-on-surface uppercase">
+              04 / SOCIAL MEDIA CAMPAIGN
+            </h2>
+            <span class="material-symbols-outlined text-title-md text-dark-primary" aria-hidden="true">campaign</span>
+          </div>
+          <div class="rounded-2xl bg-light-on-primary/10 border border-light-on-primary/15 p-gutter-sm flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="mono-xs" class="font-mono text-mono-xs text-dark-on-surface uppercase tabular-nums">10K+ Engagement // 20+ Visuals</span>
+            <span class="material-symbols-outlined text-body-md text-ios-green" aria-hidden="true">trending_up</span>
+          </div>
+        </article>
+
+      </main>
+
+      <!-- BOTTOM FOOTER PILL -->
+      <footer id="contact" class="w-full rounded-full bg-obsidian/95 backdrop-blur-xl border border-light-on-primary/15 shadow-2xl px-gutter-md py-gutter-sm flex items-center justify-center text-center">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface uppercase tracking-widest">
+          DISCOVER MORE WORK // VIEW ALL ON GITHUB / BEHANCE
+        </p>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- Interactive Category Filter Script -->
+  <script>
+    (function () {
+      var filterBtns = document.querySelectorAll('[data-filter]');
+      var cards = document.querySelectorAll('[data-project-card]');
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var target = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            b.classList.remove('bg-light-on-primary', 'text-obsidian');
+            b.classList.add('bg-light-on-primary/5', 'text-dark-on-surface-variant');
+          });
+          btn.classList.add('bg-light-on-primary', 'text-obsidian');
+          btn.classList.remove('bg-light-on-primary/5', 'text-dark-on-surface-variant');
+
+          cards.forEach(function (card) {
+            var cats = card.getAttribute('data-category') || '';
+            if (target === 'all' || cats.indexOf(target) !== -1) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
