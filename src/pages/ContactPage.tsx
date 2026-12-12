@@ -4,6 +4,7 @@ import { EditorDock } from '../components/layout/EditorDock';
 import { GlassShell } from '../components/layout/GlassShell';
 import { GlassCard } from '../components/ui/GlassCard';
 import { MaterialIcon } from '../components/ui/MaterialIcon';
+import { Modal } from '../components/ui/Modal';
 import { SocialIcon } from '../components/ui/SocialIcon';
 import { useLanguage } from '../context/LanguageContext';
 import { AVATAR_IMAGE, PROFILE } from '../data/profile';
@@ -44,6 +45,7 @@ export function ContactPage() {
   const [message, setMessage] = useState('');
   const [sent, setSent] = useState(false);
   const [copiedField, setCopiedField] = useState<'email' | 'phone' | null>(null);
+  const [vcardOpen, setVcardOpen] = useState(false);
   const [mapTheme, setMapTheme] = useState<'dark' | 'light'>('light');
   const [currentTime, setCurrentTime] = useState(formatVietnamTime);
 
@@ -260,32 +262,31 @@ export function ContactPage() {
                     </div>
                   </div>
 
-                  {/* Compact vCard & CV Action Pills */}
+                  {/* Sleek vCard & CV Action Pills */}
                   <div className="flex items-center gap-1.5 shrink-0">
                     <button
                       type="button"
-                      onClick={() => {
-                        downloadVCard();
-                        dockActions.notify('Đã tải danh bạ Nguyen-Van-Han.vcf');
-                      }}
-                      title={lang === 'vi' ? 'Lưu danh bạ (.vcf)' : 'Save vCard (.vcf)'}
+                      onClick={() => setVcardOpen(true)}
+                      title={lang === 'vi' ? 'Mở thẻ danh thiếp vCard' : 'Open Digital vCard'}
                       aria-label="Download vCard"
-                      className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-obsidian/80 hover:bg-obsidian border border-light-on-primary/15 text-dark-on-surface font-mono text-mono-xs uppercase tactile-press"
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-obsidian/85 hover:bg-ios-blue/20 border border-light-on-primary/20 hover:border-ios-blue/60 text-dark-on-surface font-label text-label-sm shadow-md tactile-press"
                     >
-                      <MaterialIcon name="contact_page" className="text-body-sm text-dark-primary" />
+                      <MaterialIcon name="badge" className="text-body-sm text-sky-300" />
                       <span>vCard</span>
                     </button>
                     <button
                       type="button"
                       onClick={() => {
-                        openPrintableResume();
-                        dockActions.notify('Đã mở bản CV');
+                        openPrintableResume(lang);
+                        dockActions.notify(
+                          lang === 'vi' ? 'Đã mở bản CV chuẩn A4' : 'Opened A4 printable CV'
+                        );
                       }}
-                      title={lang === 'vi' ? 'Xem / Tải CV' : 'View / Download CV'}
+                      title={lang === 'vi' ? 'Xem & Tải CV chuẩn A4' : 'View & Download A4 CV'}
                       aria-label="Download CV"
-                      className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full bg-light-on-primary text-obsidian hover:bg-light-on-primary/90 font-mono text-mono-xs font-semibold uppercase tactile-press"
+                      className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-ios-blue to-sky-500 hover:brightness-110 text-light-on-primary font-label text-label-sm shadow-[0_6px_18px_rgba(10,102,214,0.4)] tactile-press"
                     >
-                      <MaterialIcon name="download" className="text-body-sm" />
+                      <MaterialIcon name="description" className="text-body-sm" />
                       <span>CV</span>
                     </button>
                   </div>
@@ -456,6 +457,87 @@ export function ContactPage() {
               </GlassCard>
             </motion.div>
           </section>
+          {/* Apple Wallet Digital vCard Pass Modal */}
+          <Modal
+            open={vcardOpen}
+            onClose={() => setVcardOpen(false)}
+            title={PROFILE.fullName}
+            subtitle="DIGITAL VCARD // APPLE WALLET PASS"
+            maxWidthClass="max-w-md"
+          >
+            <div className="flex flex-col gap-4">
+              {/* Metallic Glass Pass Card */}
+              <div className="relative rounded-3xl bg-gradient-to-br from-[#162238] via-obsidian to-[#111926] border border-ios-blue/35 p-5 overflow-hidden shadow-[0_20px_50px_rgba(10,102,214,0.25)] flex flex-col gap-4">
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute -top-16 -right-12 w-44 h-44 rounded-full bg-ios-blue/25 blur-3xl"
+                />
+
+                <div className="relative z-10 flex items-center gap-3.5">
+                  <div className="w-16 h-16 rounded-2xl p-0.5 bg-gradient-to-tr from-ios-blue via-cyan-400 to-ios-green shadow-lg shrink-0">
+                    <img
+                      src={AVATAR_IMAGE}
+                      alt={PROFILE.fullName}
+                      className="w-full h-full rounded-[14px] object-cover object-top"
+                    />
+                  </div>
+                  <div className="flex flex-col gap-0.5 min-w-0">
+                    <span className="font-mono text-[10px] text-sky-300 uppercase">
+                      HẢI ANH, VIỆT NAM
+                    </span>
+                    <span className="font-headline text-headline-sm text-dark-on-surface uppercase truncate">
+                      {PROFILE.fullName}
+                    </span>
+                    <span className="font-body text-body-sm text-dark-on-surface-variant truncate">
+                      {t(PROFILE.roleSubtitle)}
+                    </span>
+                  </div>
+                </div>
+
+                <div className="relative z-10 grid grid-cols-1 gap-2 pt-3 border-t border-light-on-primary/10 font-mono text-body-sm text-dark-on-surface">
+                  <div className="flex items-center gap-2">
+                    <MaterialIcon name="mail" className="text-body-md text-sky-300" />
+                    <span className="truncate">{PROFILE.email}</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <MaterialIcon name="call" className="text-body-md text-ios-green" />
+                    <span className="tabular-nums">{PROFILE.phone}</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <MaterialIcon name="work" className="text-body-md text-amber-300" />
+                    <span className="font-body text-body-sm truncate">
+                      Phòng VH-XH xã Minh Thái • CĐS &amp; ĐMST
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => {
+                    downloadVCard();
+                    dockActions.notify('Đã tải danh bạ Nguyen-Van-Han.vcf');
+                  }}
+                  className="flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-full bg-ios-blue hover:brightness-110 text-light-on-primary font-label text-label-sm uppercase shadow-[0_10px_24px_rgba(10,102,214,0.4)] tactile-press"
+                >
+                  <MaterialIcon name="download" className="text-body-md" />
+                  <span>{lang === 'vi' ? 'Tải danh bạ (.vcf)' : 'Download vCard (.vcf)'}</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    openPrintableResume(lang);
+                    setVcardOpen(false);
+                  }}
+                  className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-full bg-light-on-primary/10 hover:bg-light-on-primary/20 border border-light-on-primary/15 text-dark-on-surface font-label text-label-sm uppercase tactile-press"
+                >
+                  <MaterialIcon name="description" className="text-body-md" />
+                  <span>CV</span>
+                </button>
+              </div>
+            </div>
+          </Modal>
         </main>
       )}
     </GlassShell>
